@@ -34,3 +34,5 @@ Results from google drive, where GMailToDrive spreadsheet is located:
 
 Conversatin (thread) Folder contents:
 ![](https://i.imgur.com/guWm0aK.png)
+
+duplicateMessageWithoutAttachments clones e-mail message in gmail without attachments. And it does not work without Gmail api configuration. It can be added and configured through google cloud plartform: console.cloud.google.com as described in https://developers.google.com/apps-script/guides/services/advanced
