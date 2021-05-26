@@ -1,7 +1,7 @@
 Welcome to the GmailToDrive wiki!
 Create new google spreadsheet and add scripts to it.
 Create two sheets inside spreadsheet. 
-One called "SettingsAndRunningValues":
+One called "SettingsAndRunningValues" and another "Trans"
 
 Example values
 
