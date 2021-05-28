@@ -1,9 +1,15 @@
-Welcome to the GmailToDrive wiki!
 Create new google spreadsheet and add scripts to it.
 Create two sheets inside spreadsheet. 
 One called "SettingsAndRunningValues" and another "Trans"
+Trans sheet blueprint:
+`Script run date	Message date	From	To	Cc	Subject	Size in bytes	AttachmentsCount	Link to thread	FolderId	MessageBody_FileId	Folder with saved attachments / eml files	Message body HTML	DupsCleaned`
 
-Example values
+Columns L & M 'Folder with saved attachments / eml files' & 'Message body HTML' has to have two formulas prepared in row 2
+=hyperlink("https://drive.google.com/drive/u/0/folders/"&J2, "View Folder")
+=hyperlink("https://drive.google.com/file/d/"&K2, "View message body HTML")
+
+
+Example running values
 
 ![](https://i.imgur.com/adiSnHD.png)
 
