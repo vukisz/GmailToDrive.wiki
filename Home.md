@@ -24,7 +24,7 @@ Go to gmail and create two labels aaaLargeEmails and aaattachments_archivedtodri
 Assign all larger conversations to aaaLargeEmails. For example search for conversations (threads) larger than 15MB: size:15000000
 
 Then on a spreadsheet click GmailToDrive->Run GmailToDrive:
-![](https://i.imgur.com/HZTDmRx.png)
+![](https://i.imgur.com/uB5V18l.png)
 
 Results from sheets perspective:
 ![](https://i.imgur.com/4lFF9ow.png)
